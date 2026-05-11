@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ViralIQ
 
 AI-powered content virality analyzer built to win the **8x Engineer Contest** through product polish, cinematic UX, and believable AI critique flow.
@@ -76,3 +77,7 @@ Open `http://localhost:3000`.
 
 - Analysis is generated via a deterministic AI-critique simulation route (`/api/analyze`) for reliable demos.
 - Local storage is used for draft/result persistence in MVP mode.
+=======
+# Viral-Clone-AI-Content-Virality-Analyzer-8x-engineer-
+ViralIQ is a premium, AI-powered Next.js dashboard that analyzes video hooks, captions, and retention signals to deliver cinematic, demo-ready insights for content creators.
+>>>>>>> c72e1cfd5fb3eb042c4fca3992188eed94698e59
