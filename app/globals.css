@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 230 34% 4%;
+  --foreground: 220 40% 98%;
+  --card: 228 32% 9%;
+  --card-foreground: 220 40% 96%;
+  --border: 230 28% 22%;
+  --primary: 262 83% 68%;
+  --primary-foreground: 240 16% 10%;
+  --muted: 228 30% 13%;
+  --muted-foreground: 220 22% 74%;
+  --accent: 37 92% 58%;
+  --accent-foreground: 240 16% 10%;
+  --radius: 1rem;
+}
+
+* {
+  @apply border-border;
+}
+
+html,
+body {
+  @apply min-h-full bg-background text-foreground antialiased;
+}
+
+body {
+  font-family: var(--font-body), system-ui, sans-serif;
+  background-image:
+    radial-gradient(circle at 12% -2%, rgba(139, 92, 246, 0.22), transparent 35%),
+    radial-gradient(circle at 85% 10%, rgba(245, 158, 11, 0.16), transparent 35%),
+    radial-gradient(circle at 48% 92%, rgba(59, 130, 246, 0.16), transparent 36%),
+    linear-gradient(180deg, rgba(8, 8, 14, 0.9), rgba(4, 4, 8, 1));
+  background-attachment: fixed;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading), system-ui, sans-serif;
+}
+
+::selection {
+  background: rgba(139, 92, 246, 0.35);
+  color: white;
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply border border-white/10 bg-slate-950/45 backdrop-blur-xl;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-violet-300 via-indigo-100 to-amber-200 bg-clip-text text-transparent;
+  }
+
+  .focus-ring {
+    @apply outline-none ring-offset-0 transition focus-visible:ring-2 focus-visible:ring-violet-400/75;
+  }
+}
